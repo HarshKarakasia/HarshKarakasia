@@ -66,16 +66,8 @@ To work as an **AI/ML Engineer in high-performance industries** where data-drive
 
 ## 📫 Let's Connect
 
-- 💼 LinkedIn: (Add Your Link)
-- 📧 Email: (Add Your Email)
-
----
-
-## 📊 GitHub Stats
-
-![Harsh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=HarshKarakasia&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HarshKarakasia&layout=compact&theme=tokyonight)
+- 💼 LinkedIn: https://www.linkedin.com/in/harsh-karakasia-662561354/
+- 📧 Email: harshkarakasia2@gmail.com
 
 ---
 
